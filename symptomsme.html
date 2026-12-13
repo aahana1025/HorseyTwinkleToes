@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>HealthCheck | Symptoms</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <h2>HealthCheck.</h2>
+        <a href="/">Home</a>
+    </nav>
+
+    <div class="form-container">
+
+        <h1>Begining</h1>
+
+        <p>Select all the common symptoms you are currently experiencing.</p>
+
+        <form action="/symptoms" method="POST">
+
+            <h3>Common:</h3>
+
+            <div class="symptom-grid">
+
+                <label>
+                    <input type="checkbox"
+                    name="symptoms" value="Headache">
+                    Headache
+                </label>
+
+                <label>
+                    <input type="checkbox"
+                    name="symptoms" value="Fever">
+                    Fever
+                </label>
+
+                <label>
+                    <input type="checkbox"
+                    name="symptoms" value="Cough">
+                    Cough
+                </label>
+
+                <label>
+                    <input type="checkbox"
+                    name="symptoms" value="Fatigue">
+                    Fatigue
+                </label>
+
+                <label>
+                    <input type="checkbox"
+                    name="symptoms" value="Nausea">
+                    Nausea
+                </label>
+
+                <label>
+                    <input type="checkbox"
+                    name="symptoms" value="Sore Throat">
+                    Sore Throat
+                </label>
+
+                <label>
+                    <input type="checkbox"
+                    name="symptoms" value="Dizziness">
+                    Dizziness
+                </label>
+
+                <label>
+                    <input type="checkbox"
+                    name="symptoms" value="Muscle Pain">
+                    Muscle Pain
+                </label>
+
+            </div>
+
+            <h3>Additional</h3>
+
+            <textarea
+                name="additional_info"
+                placeholder="Describe any other symptoms you are experiencing..."
+                rows="5">
+            </textarea>
+
+            <button type="submit">
+                Submit Symptoms
+            </button>
+
+        </form>
+
+    </div>
+
+</body>
+</html>

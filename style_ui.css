@@ -1,0 +1,183 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f8fc;
+    color: #243447;
+}
+
+/* Navigation bar */
+
+.navbar {
+    background-color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.navbar h2 {
+    color: #2878b5;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #243447;
+    font-weight: bold;
+}
+
+/* Homepage */
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.hero-content {
+    max-width: 700px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    color: #174b75;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+    color: #60758a;
+}
+
+/* Buttons */
+
+.start-button,
+button {
+    display: inline-block;
+    background-color: #2878b5;
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.start-button:hover,
+button:hover {
+    background-color: #174b75;
+}
+
+/* Questionnaire container */
+
+.form-container {
+    background-color: white;
+    max-width: 750px;
+    margin: 60px auto;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+}
+
+.form-container h1 {
+    color: #174b75;
+    margin-bottom: 15px;
+}
+
+.form-container p {
+    color: #60758a;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.form-container h3 {
+    margin: 25px 0 15px;
+    color: #2878b5;
+}
+
+/* Symptom checkboxes */
+
+.symptom-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.symptom-grid label {
+    background-color: #f0f6fb;
+    padding: 15px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.symptom-grid input {
+    margin-right: 8px;
+}
+
+/* Text area */
+
+textarea {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #ccd9e5;
+    border-radius: 8px;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    resize: vertical;
+    margin-bottom: 20px;
+}
+
+textarea:focus {
+    outline: 2px solid #2878b5;
+}
+
+/* Disclaimer */
+
+.disclaimer {
+    font-size: 13px !important;
+    color: #8796a5 !important;
+    margin-top: 25px;
+}
+
+/* Results */
+
+.form-container ul {
+    padding-left: 25px;
+    margin-bottom: 20px;
+}
+
+.form-container li {
+    margin-bottom: 10px;
+}
+
+/* Mobile responsiveness */
+
+@media (max-width: 600px) {
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .form-container {
+        margin: 20px;
+        padding: 25px;
+    }
+
+    .symptom-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
